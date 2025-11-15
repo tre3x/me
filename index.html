@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shreyan | AI & ML Research Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Shreyan, PhD student working on AI, ML, and foundation model evaluation." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">
+        <span class="logo-dot"></span>
+        <span class="logo-text">shreyan.dev</span>
+      </a>
+      <nav class="nav">
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#pulse">Pulse</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#stack">Toolkit</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="section hero">
+      <div class="container hero-stack">
+        <div class="hero-intro">
+          <p class="eyebrow">PhD @ Iowa State · Applied AI</p>
+          <h1>Shreyan Ganguly</h1>
+          <p class="hero-lede">
+            I evaluate and distill large models so they behave on real, noisy data—whether the inputs are crop images,
+            EEG traces, or speech captured in the field.
+          </p>
+          <div class="hero-meta">
+            <span class="pill">Open to Summer 2026 internships</span>
+            <span class="pill pill-soft">Applied ML</span>
+            <span class="pill pill-soft">Foundation model eval</span>
+          </div>
+          <div class="hero-cta">
+            <a href="#work" class="btn primary-btn">Jump to work</a>
+            <a href="mailto:shreyang@iastate.edu" class="btn ghost-btn">Say hi</a>
+          </div>
+          <ul class="hero-highlights">
+            <li><span>Now</span> Research Assistant · Mechanical Engineering (Iowa State)</li>
+            <li><span>Focus</span> LLM/VLM evaluation, speech + EEG distillation, ag/biomed agents</li>
+            <li><span>Stack</span> Python · PyTorch · Hugging Face · Retrieval</li>
+          </ul>
+          <div class="hero-links">
+            <a href="https://drive.google.com/file/d/1J_M2ANGzuL5oxJrgugg4zNf9cXD5_vIL/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+            <span>·</span>
+            <a href="https://github.com/tre3x" target="_blank" rel="noopener">GitHub</a>
+            <span>·</span>
+            <a href="https://www.linkedin.com/in/shreyan-ganguly-467882191/" target="_blank" rel="noopener">LinkedIn</a>
+            <span>·</span>
+            <a href="https://scholar.google.com/citations?user=hevENGEAAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <p class="stat-title">Evaluation first</p>
+            <p class="stat-body">LLMs/VLMs audited with domain judges for agriculture, and scientific reasoning.</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-title">Distillation</p>
+            <p class="stat-body">Deep Model compression to bring ASR + EEG pipelines to edge hardware.</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-title">Field notes</p>
+            <p class="stat-body">Messy sensors → retrieval + tool use stacks for agronomists & biomedical teams.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pulse" class="section pulse-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Pulse</h2>
+          <p>Three current threads I’m iterating on.</p>
+        </div>
+        <div class="snapshot-grid">
+          <article class="snapshot-card">
+            <p class="card-label">Evaluation</p>
+            <h3>Reasoning stress tests</h3>
+            <p>Multi-turn judge harness for plant science, soil, and climate plans with grounded open-ended scoring.</p>
+          </article>
+          <article class="snapshot-card">
+            <p class="card-label">Distillation</p>
+            <h3>Model compression and calibration</h3>
+            <p>Adaptive teachers, latency-aware losses, and calibration audits.</p>
+          </article>
+          <article class="snapshot-card">
+            <p class="card-label">Systems</p>
+            <h3>Retrieval + tools</h3>
+            <p>LLMs that cite agronomy notes, vision cues, and sensor metadata before replying.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Recent work</h2>
+          <p>Short, high-signal blurbs. Ping me for deeper dives.</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <p class="card-label">LLMs · 2025</p>
+            <h3>Large reasoning models for agriculture</h3>
+            <p>Benchmarked top LLM/VLM stacks on multi-step agronomy decisions; exposed gaps in retrieval grounding and temporal planning.</p>
+          </article>
+          <article class="work-card">
+            <p class="card-label">Speech · 2024</p>
+            <h3>AdaKD for ASR compression</h3>
+            <p>Teacher–student distillation with adaptive loss schedules; maintained WER while cutting latency for edge clients.</p>
+          </article>
+          <article class="work-card">
+            <p class="card-label">Signals · 2024</p>
+            <h3>EEG seizure detection</h3>
+            <p>Hybrid CNN/transformer encoders with calibration diagnostics across animals and labs.</p>
+          </article>
+          <article class="work-card">
+            <p class="card-label">Vision</p>
+            <h3>Shot boundary & plant ID</h3>
+            <p>Video forensics tooling for archival footage plus fine-grained plant classifiers tuned for field noise.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Experience</h2>
+          <p>A quick timeline of roles that shaped my research style.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <p class="card-label">2024 — Present</p>
+            <h3>Research Assistant · Iowa State</h3>
+            <p>Lead eval efforts for large reasoning models; build retrieval + tool use interfaces for agronomy partners.</p>
+          </article>
+          <article class="timeline-item">
+            <p class="card-label">2023 — 2024</p>
+            <h3>Research Associate · IISc</h3>
+            <p>Distilled streaming ASR models, tuned multilingual evaluation harnesses, and shipped prototypes to edge devices.</p>
+          </article>
+          <article class="timeline-item">
+            <p class="card-label">Earlier</p>
+            <h3>Internships & open-source</h3>
+            <p>Media forensics, plant phenotyping, and GSoC experiences working on pragmatic CV pipelines.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section stack-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Toolkit & notes</h2>
+          <p>Tools I lean on and notes I’m writing next.</p>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-column">
+            <h3>Stack</h3>
+            <div class="pill-row">
+              <span class="pill">Python</span>
+              <span class="pill">PyTorch</span>
+              <span class="pill">Hugging Face</span>
+              <span class="pill">Lightning</span>
+              <span class="pill">Weights & Biases</span>
+              <span class="pill">Vector stores</span>
+            </div>
+            <div class="pill-row">
+              <span class="pill pill-soft">LLM/VLM evaluation</span>
+              <span class="pill pill-soft">Knowledge distillation</span>
+              <span class="pill pill-soft">Prompt + tool orchestration</span>
+            </div>
+          </div>
+          <div class="stack-column notes">
+            <h3>Notes draft queue</h3>
+            <ul class="notes-list">
+              <li>
+                <strong>Evaluating LLMs for agriculture</strong>
+                <p>Grounded metrics, domain shift, and how to score tool use.</p>
+              </li>
+              <li>
+                <strong>Edge-ready ASR</strong>
+                <p>How I decide what to keep vs. compress in speech students.</p>
+              </li>
+              <li>
+                <strong>Deepfake reality checks</strong>
+                <p>Designing detectors that survive messy newsroom footage.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Contact</h2>
+          <p>Reach out for internships, collabs, or evaluation chats.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <p>Email works best. Include a sentence on the problem you’re tackling.</p>
+            <p class="contact-line">Email: <a href="mailto:shreyang@iastate.edu">shreyang@iastate.edu</a></p>
+            <p class="contact-line">Also on <a href="https://www.linkedin.com/in/shreyan-ganguly-467882191/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/tre3x" target="_blank" rel="noopener">GitHub</a></p>
+          </div>
+          <div class="contact-card">
+            <form class="contact-form" onsubmit="return false;">
+              <label for="message">Quick scratchpad</label>
+              <textarea id="message" placeholder="Draft your intro or jot project notes"></textarea>
+              <p class="contact-form-hint">Static page: copy + paste into your email when ready.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Shreyan. Built with HTML, CSS, JS · Hosted on GitHub Pages.</p>
+      <p class="footer-meta">Last updated: <span id="lastUpdated">Nov 2025</span></p>
+    </div>
+  </footer>
+
+  <div class="ai-widget" id="aiWidget">
+    <button class="ai-widget-toggle" id="aiWidgetToggle" aria-label="Toggle research bot">
+      <span>?</span>
+    </button>
+    <div class="ai-widget-panel" id="aiWidgetPanel">
+      <div class="ai-widget-header">
+        <h3>Research bot (toy)</h3>
+        <p>Offline demo – no data leaves your browser.</p>
+      </div>
+      <div class="ai-widget-body" id="aiWidgetBody">
+        <div class="ai-msg ai-msg-bot">
+          <p>Ask me something like “What does your ASR distillation work do?”</p>
+        </div>
+      </div>
+      <form class="ai-widget-input" id="aiWidgetForm">
+        <input type="text" id="aiWidgetText" placeholder="Ask about my research..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
